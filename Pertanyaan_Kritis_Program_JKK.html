@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pertanyaan Kritis Program JKK</title>
+<meta name="claude:search" content="Daftar pertanyaan kritis atas empat dokumen program JKK BPJS Ketenagakerjaan: standardisasi koding ePLKK, AI verifikasi klaim, jenjang karier tim pelayanan, dan formulir kredensial PLKK rumah sakit. Pembaca menyaring pertanyaan per dokumen atau prioritas dan menyalinnya untuk bahan rapat. Tampilan memo telaah dengan kartu bernomor.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<style>
+/* Tata letak: satu kolom memo telaah, bilah saringan menempel di atas, kartu pertanyaan bernomor per dokumen */
+:root{--bg:#f2f5f4;--surface:#ffffff;--ink:#14201d;--muted:#586661;--line:#d5dedb;--accent:#0a6a56;--flag:#b0420e;--flag-bg:#fbeee6;
+--display:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;--body:"Public Sans","Segoe UI",system-ui,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0f1715;--surface:#17221f;--ink:#e6eeeb;--muted:#9aaaa4;--line:#2a3a35;--accent:#4fc3a6;--flag:#f0915c;--flag-bg:#33201a}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0f1715;--surface:#17221f;--ink:#e6eeeb;--muted:#9aaaa4;--line:#2a3a35;--accent:#4fc3a6;--flag:#f0915c;--flag-bg:#33201a}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--body)}
+.wrap{max-width:760px;margin:0 auto;padding:0 16px}
+h1,h2{font-family:var(--display);text-wrap:balance;margin:0}
+p{margin:0}
+button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{padding:28px 0 20px}
+.eyebrow{font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}
+h1{font-size:clamp(28px,7vw,40px);line-height:1.1;margin-top:8px}
+.lede{margin-top:12px;color:var(--muted);max-width:62ch}
+.docs{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:6px;font-size:14px}
+.docs li{display:flex;gap:10px;align-items:baseline}
+.code{font-family:var(--display);font-weight:700;color:var(--accent);min-width:1.4em;font-variant-numeric:tabular-nums}
+</style>
+<header class="wrap">
+  <p class="eyebrow">Bahan telaah · JKK dan PLKK</p>
+  <h1>Pertanyaan Kritis Program JKK</h1>
+  <p class="lede">44 pertanyaan untuk penyusun kajian, disusun dari empat dokumen yang diunggah. Setiap pertanyaan disertai dasar yang bisa dicek langsung di dokumennya.</p>
+  <ul class="docs">
+    <li><span class="code">K</span><span>Kajian Standardisasi Koding Diagnosis dan Tindakan Medis pada Sistem ePLKK</span></li>
+    <li><span class="code">A</span><span>Kajian Strategis AI untuk Verifikasi Klaim JKK, 2027–2031</span></li>
+    <li><span class="code">J</span><span>Kajian Penataan Jenjang Karier dan Kepangkatan Tim Pelayanan Kantor Cabang</span></li>
+    <li><span class="code">F</span><span>Formulir Penilaian Kredensial PLKK, Rumah Sakit Tingkat Lanjutan</span></li>
+    <li><span class="code">X</span><span>Pertanyaan lintas dokumen</span></li>
+  </ul>
+</header>
+
+<style>
+.find{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:18px}
+.find h2{font-size:18px}
+.find ol{margin:12px 0 0;padding-left:20px;display:grid;gap:10px}
+.find li::marker{font-weight:600;color:var(--accent)}
+.find b{font-weight:600}
+</style>
+<section class="wrap">
+  <div class="find">
+    <h2>Lima temuan yang paling perlu dijawab</h2>
+    <ol>
+      <li><b>Tidak ada angka dasar.</b> Ketiga kajian tidak memuat nilai klaim, selisih tarif, waktu verifikasi, jumlah pegawai terdampak, maupun anggaran.</li>
+      <li><b>Akurasi AI diukur terhadap petugas</b> yang oleh kajian koding sendiri disebut terbatas kompetensi medisnya.</li>
+      <li><b>Koding tidak masuk roadmap AI 2027</b>, padahal kajian koding menyebut dirinya fondasi pengembangan AI.</li>
+      <li><b>Formulir kredensial bisa memberi kriteria B dari sarana saja</b>, tanpa satu poin pun dari aspek SDM, dan pembaginya tidak cocok dengan jumlah butir.</li>
+      <li><b>Tabel grade saling tumpang tindih</b> antarjabatan dan hanya memakai kelas kantor, berlawanan dengan prinsip yang ditulis kajian itu sendiri.</li>
+    </ol>
+  </div>
+</section>
+
+<style>
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);margin-top:20px}
+.bar .wrap{display:flex;gap:8px;align-items:center;padding-top:10px;padding-bottom:10px}
+.chips{display:flex;gap:6px;overflow-x:auto;flex:1;min-width:0;scrollbar-width:none;padding:2px}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:6px 12px;font-size:14px;font-weight:500;cursor:pointer;white-space:nowrap}
+.chip[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--bg)}
+.copy{flex:none;border:1px solid var(--accent);background:transparent;color:var(--accent);border-radius:8px;padding:6px 10px;font-size:14px;font-weight:600;cursor:pointer}
+.status{font-size:13px;color:var(--muted);padding:8px 0 0}
+</style>
+<div class="bar">
+  <div class="wrap">
+    <div class="chips" role="group" aria-label="Saring pertanyaan">
+      <button class="chip" id="f-all" data-f="all" aria-pressed="true">Semua</button>
+      <button class="chip" id="f-p" data-f="p" aria-pressed="false">Prioritas</button>
+      <button class="chip" id="f-k" data-f="k" aria-pressed="false">Koding</button>
+      <button class="chip" id="f-a" data-f="a" aria-pressed="false">AI</button>
+      <button class="chip" id="f-j" data-f="j" aria-pressed="false">Karier</button>
+      <button class="chip" id="f-f" data-f="f" aria-pressed="false">Kredensial</button>
+      <button class="chip" id="f-x" data-f="x" aria-pressed="false">Lintas</button>
+    </div>
+    <button class="copy" id="copy">Salin</button>
+  </div>
+</div>
+<div class="wrap"><p class="status" id="status" aria-live="polite">Menampilkan 44 pertanyaan. Tombol Salin menyalin pertanyaan yang sedang tampil.</p></div>
+
+<style>
+main{padding-bottom:48px}
+.sec{margin-top:28px}
+.sec-h{display:flex;gap:12px;align-items:baseline;border-bottom:2px solid var(--ink);padding-bottom:8px}
+.sec-h .code{font-size:26px}
+.sec-h h2{font-size:20px;line-height:1.2}
+.sec-h small{display:block;font:400 13px/1.4 var(--body);color:var(--muted);margin-top:3px}
+.qs{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:10px}
+.q{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--line);border-radius:8px;padding:14px 14px 14px 12px;display:grid;grid-template-columns:auto 1fr;gap:4px 10px}
+.q.p{border-left-color:var(--flag)}
+.id{font-family:var(--display);font-weight:700;font-size:15px;color:var(--accent);font-variant-numeric:tabular-nums;min-width:2.2em;padding-top:1px}
+.t{font-weight:600;line-height:1.45}
+.w{grid-column:2;font-size:14.5px;color:var(--muted)}
+.w b{font-weight:600;color:var(--ink)}
+.meta{grid-column:2;display:flex;gap:6px;flex-wrap:wrap;margin-top:4px}
+.tag{font-size:12px;font-weight:600;border:1px solid var(--line);border-radius:4px;padding:1px 7px;color:var(--muted)}
+.tag.pr{background:var(--flag-bg);border-color:transparent;color:var(--flag)}
+.tex{white-space:nowrap}
+.katex{font-size:1em}
+[hidden]{display:none!important}
+footer{border-top:1px solid var(--line);padding:16px 0 40px;font-size:13px;color:var(--muted)}
+</style>
+<main class="wrap">
+
+<section class="sec" data-s="k">
+  <div class="sec-h"><span class="code">K</span><h2>Standardisasi koding ePLKK<small>Koding diagnosis, tindakan, obat, alkes, implan, dan referensi tarif</small></h2></div>
+  <ol class="qs">
+    <li class="q p" data-d="k"><span class="id">K1</span><p class="t">Seberapa besar masalahnya dalam rupiah? Berapa selisih tarif untuk tindakan sejenis antar-PLKK, dan berapa perkiraan lebih bayar per tahun?</p><p class="w"><b>Dasar:</b> tabel Identifikasi Permasalahan menyebut "variasi biaya" dan "potensi ketidaksesuaian tarif" tanpa satu angka pun. Tanpa angka dasar, manfaat standardisasi tidak bisa diukur nanti.</p><div class="meta"><span class="tag pr">Prioritas</span><span class="tag">Data</span></div></li>
+    <li class="q" data-d="k"><span class="id">K2</span><p class="t">Mengapa menyusun standar sendiri, bukan menumpang pada koding ICD-10 dan ICD-9-CM yang sudah dipakai rumah sakit untuk klaim JKN? Versi mana yang dipakai dan siapa yang memelihara pembaruannya?</p><p class="w"><b>Dasar:</b> tabel Konsep Koding hanya menulis "ICD-10 atau standar diagnosis yang berlaku". Versi, pemelihara, dan hubungan dengan sistem casemix rumah sakit tidak disebut.</p><div class="meta"><span class="tag">Desain</span></div></li>
+    <li class="q" data-d="k"><span class="id">K3</span><p class="t">Bagaimana kode penyebab luar cedera dan kode penyakit akibat kerja diwajibkan? Dua hal itu yang membedakan klaim JKK dari klaim kesehatan biasa.</p><p class="w"><b>Dasar:</b> kajian mencakup JKK dan PAK, tetapi komponen koding hanya diagnosis, tindakan, operasi, obat, alkes, dan tarif. Penentuan hubungan kerja tidak ikut dikodekan.</p><div class="meta"><span class="tag">Desain</span></div></li>
+    <li class="q p" data-d="k"><span class="id">K4</span><p class="t">Selama pembayaran tetap fee for service, koding hanya memberi label pada tagihan. Apa pengendali jumlah tindakan, dan siapa yang mengaudit kebenaran kode ketika kode mulai menentukan tarif?</p><p class="w"><b>Dasar:</b> Analisis Manfaat menjanjikan berkurangnya upcoding. Upcoding justru muncul ketika kode dikaitkan dengan tarif, dan pemberi kodenya adalah rumah sakit yang menagih.</p><div class="meta"><span class="tag pr">Prioritas</span><span class="tag">Risiko</span></div></li>
+    <li class="q" data-d="k"><span class="id">K5</span><p class="t">Jika tarif rumah sakit di atas referensi, siapa yang menanggung selisihnya? Apa jaminan tertulis bahwa peserta tidak ditagih dan rumah sakit tidak menolak pasien JKK?</p><p class="w"><b>Dasar:</b> Kesimpulan menyatakan pengendalian biaya harus seimbang dengan hak peserta atas layanan sesuai kebutuhan medis, tanpa mekanisme pelindungnya.</p><div class="meta"><span class="tag">Peserta</span></div></li>
+    <li class="q" data-d="k"><span class="id">K6</span><p class="t">Pengecualian untuk kondisi medis khusus diputus oleh siapa, dalam berapa hari, dan berapa porsi klaim yang wajar lolos lewat jalur ini?</p><p class="w"><b>Dasar:</b> Rekomendasi 6 membuka pengecualian berdasarkan justifikasi dokter. Tanpa batas dan pemantauan, pengecualian bisa menjadi jalur utama.</p><div class="meta"><span class="tag">Tata kelola</span></div></li>
+    <li class="q" data-d="k"><span class="id">K7</span><p class="t">Referensi tarif per wilayah dibagi dengan dasar apa, ditetapkan siapa, dan diperbarui seberapa sering? Apakah negosiasi di kantor cabang benar-benar hilang?</p><p class="w"><b>Dasar:</b> masalah nomor 7 adalah negosiasi tarif berulang. Rekomendasi 2 memindahkannya ke referensi wilayah, yang tetap perlu ditetapkan dan diperbarui oleh seseorang.</p><div class="meta"><span class="tag">Tata kelola</span></div></li>
+    <li class="q" data-d="k"><span class="id">K8</span><p class="t">Kapan mulai berlaku, berapa biayanya, perubahan apa yang dibutuhkan di ePLKK, dan berapa PLKK yang hari ini punya petugas koding?</p><p class="w"><b>Dasar:</b> kajian tidak memuat lini masa, anggaran, penanggung jawab, maupun rencana peralihan untuk PKS yang sedang berjalan.</p><div class="meta"><span class="tag">Pelaksanaan</span></div></li>
+  </ol>
+</section>
+
+<section class="sec" data-s="a">
+  <div class="sec-h"><span class="code">A</span><h2>AI untuk verifikasi klaim JKK<small>Realisasi saat ini, penyempurnaan PKS, dan roadmap 2027–2031</small></h2></div>
+  <ol class="qs">
+    <li class="q" data-d="a"><span class="id">A1</span><p class="t">Berapa klaim yang sudah dibaca AI, di PLKK mana, dan berapa persen rekomendasinya dikoreksi petugas?</p><p class="w"><b>Dasar:</b> Bagian III menilai kinerja dengan kata "terbatas" dan "belum optimal" pada enam aspek, tanpa angka uji coba.</p><div class="meta"><span class="tag">Data</span></div></li>
+    <li class="q p" data-d="a"><span class="id">A2</span><p class="t">Akurasi diukur dari kesesuaian AI dengan hasil petugas. Jika petugas keliru, AI yang meniru ikut dihitung akurat. Apa pembanding independennya?</p><p class="w"><b>Dasar:</b> tabel Indikator Keberhasilan, baris Akurasi. Kajian koding mencatat keterbatasan kompetensi medis petugas sebagai masalah nomor 6.</p><div class="meta"><span class="tag pr">Prioritas</span><span class="tag">Ukuran</span></div></li>
+    <li class="q" data-d="a"><span class="id">A3</span><p class="t">Delapan indikator tidak punya angka awal, target, dan tenggat. Waktu verifikasi "semakin singkat" itu dari berapa hari menjadi berapa, dan pada kondisi apa program dihentikan?</p><p class="w"><b>Dasar:</b> seluruh sasaran di Bagian VIII ditulis sebagai arah, misalnya "meningkatnya" dan "terjaganya". Tidak ada kriteria gagal.</p><div class="meta"><span class="tag">Ukuran</span></div></li>
+    <li class="q" data-d="a"><span class="id">A4</span><p class="t">Mengapa deteksi anomali dan analisis kewajaran biaya baru dikerjakan 2030, padahal keduanya paling langsung menjaga dana dan bisa berjalan dari data tagihan?</p><p class="w"><b>Dasar:</b> roadmap menaruh anomali klaim di tahun keempat, setelah integrasi dan perluasan pada 2029.</p><div class="meta"><span class="tag">Urutan</span></div></li>
+    <li class="q" data-d="a"><span class="id">A5</span><p class="t">Penjelasan alasan AI baru dikembangkan 2029. Bagaimana petugas memvalidasi rekomendasi selama 2027 dan 2028 jika alasannya belum bisa dibaca?</p><p class="w"><b>Dasar:</b> Explainable AI adalah strategi nomor 3, tetapi di roadmap muncul pada 2029, sesudah uji coba di beberapa PLKK pada 2028.</p><div class="meta"><span class="tag">Urutan</span></div></li>
+    <li class="q" data-d="a"><span class="id">A6</span><p class="t">Pada klaim yang ditandai "terindikasi sesuai", apakah petugas tetap memeriksa penuh atau cukup menyetujui? Bagaimana klaim bermasalah yang diloloskan AI ditemukan?</p><p class="w"><b>Dasar:</b> bagan Bagian VI. Risiko ketergantungan petugas pada AI hanya dimitigasi dengan "penguatan kompetensi dan pengawasan".</p><div class="meta"><span class="tag">Risiko</span></div></li>
+    <li class="q p" data-d="a"><span class="id">A7</span><p class="t">Model AI milik siapa yang dipakai, diproses di mana, dan apakah rekam medis peserta keluar dari infrastruktur BPJS Ketenagakerjaan? Apa dasar hukum pemrosesannya?</p><p class="w"><b>Dasar:</b> strategi pertama adalah "penyempurnaan prompt", ciri model bahasa pihak ketiga. Mitigasi kebocoran data hanya "penguatan keamanan sistem dan pembatasan akses", sedangkan data kesehatan tergolong data pribadi spesifik.</p><div class="meta"><span class="tag pr">Prioritas</span><span class="tag">Data pribadi</span></div></li>
+    <li class="q" data-d="a"><span class="id">A8</span><p class="t">Berapa biaya lima tahun, termasuk lisensi, infrastruktur, tenaga ahli medis, dan pelatihan, dan berapa penghematan klaim yang dijadikan pembenarannya?</p><p class="w"><b>Dasar:</b> usulan keputusan rapat meminta roadmap 2027–2031 ditetapkan, tanpa angka biaya maupun manfaat.</p><div class="meta"><span class="tag">Anggaran</span></div></li>
+    <li class="q" data-d="a"><span class="id">A9</span><p class="t">Jika rekomendasi AI membuat klaim tertunda atau dikoreksi lalu terbukti keliru, bagaimana rumah sakit mengajukan keberatan dan siapa yang bertanggung jawab?</p><p class="w"><b>Dasar:</b> keputusan akhir ada pada petugas, tetapi alur keberatan PLKK dan dampaknya pada layanan peserta tidak dibahas.</p><div class="meta"><span class="tag">Akuntabilitas</span></div></li>
+    <li class="q" data-d="a"><span class="id">A10</span><p class="t">Pedoman implan stainless steel dan titanium disusun oleh siapa, dengan bukti apa, dan bagaimana mencegah acuan harga mengalahkan indikasi medis?</p><p class="w"><b>Dasar:</b> Bagian IV mengakui ada "perbedaan pendapat" soal implan dan belum ada acuan harga. Penyelesaiannya hanya "rekomendasi tenaga ahli".</p><div class="meta"><span class="tag">Medis</span></div></li>
+    <li class="q" data-d="a"><span class="id">A11</span><p class="t">PKS 2027 disebut fondasi. Apakah draf klausulnya sudah ada dan sudah dibahas dengan PLKK? Jika PKS terlambat, roadmap mundur berapa lama?</p><p class="w"><b>Dasar:</b> seluruh tahap 2028 sampai 2031 bergantung pada standar obat, alkes, tarif operasi, dan implan yang dijadwalkan selesai dalam satu tahun.</p><div class="meta"><span class="tag">Urutan</span></div></li>
+  </ol>
+</section>
+
+<section class="sec" data-s="j">
+  <div class="sec-h"><span class="code">J</span><h2>Jenjang karier tim pelayanan<small>Empat jabatan, tiga kelas kantor cabang, usulan batas grade 6 sampai 13</small></h2></div>
+  <ol class="qs">
+    <li class="q" data-d="j"><span class="id">J1</span><p class="t">Masalah apa yang sudah terbukti dengan data? Berapa angka pegawai keluar, lama bertahan di satu jabatan, dan kekosongan calon pimpinan pelayanan?</p><p class="w"><b>Dasar:</b> tiga dari enam butir masalah diawali kata "perlunya". Itu solusi yang ditulis sebagai masalah, dan dampaknya ditulis "potensi".</p><div class="meta"><span class="tag">Data</span></div></li>
+    <li class="q p" data-d="j"><span class="id">J2</span><p class="t">Berapa pegawai yang terdampak dan berapa tambahan beban remunerasi per tahun? Dari pos anggaran mana?</p><p class="w"><b>Dasar:</b> Rekomendasi 7 hanya meminta penyelarasan dengan "kemampuan anggaran organisasi". Tidak ada simulasi biaya.</p><div class="meta"><span class="tag pr">Prioritas</span><span class="tag">Anggaran</span></div></li>
+    <li class="q" data-d="j"><span class="id">J3</span><p class="t">Tabel grade hanya memakai jabatan dan kelas kantor. Bagaimana delapan aspek penetapan grade benar-benar masuk ke angka itu?</p><p class="w"><b>Dasar:</b> Bagian 5 menyatakan grade sebaiknya tidak hanya berdasar kelas kantor dan mencantumkan beban kerja, kompleksitas, kompetensi, sampai integritas. Tabelnya tidak mencerminkan itu.</p><div class="meta"><span class="tag">Desain</span></div></li>
+    <li class="q p" data-d="j"><span class="id">J4</span><p class="t">Penata Pelayanan kelas 1 (batas 11) melampaui Manajer Kasus kelas 3 (10) dan menyamai Kepala Bidang kelas 3 (11). Apakah tumpang tindih ini disengaja, dan apa akibatnya saat promosi atau mutasi antarkelas?</p><p class="w"><b>Dasar:</b> tabel Usulan Struktur Maksimal Grade. Manajer Kasus kelas 1 (12) juga berada di atas Kepala Bidang kelas 3 (11).</p><div class="meta"><span class="tag pr">Prioritas</span><span class="tag">Desain</span></div></li>
+    <li class="q" data-d="j"><span class="id">J5</span><p class="t">Di kantor kelas 3, batas Customer Service adalah 6 dan Penata Pelayanan 9. Apa penjelasan jarak tiga grade antara dua jabatan yang bersebelahan?</p><p class="w"><b>Dasar:</b> tabel yang sama. Antarjabatan lain jaraknya satu grade, misalnya Penata 9 ke Manajer Kasus 10.</p><div class="meta"><span class="tag">Desain</span></div></li>
+    <li class="q" data-d="j"><span class="id">J6</span><p class="t">Pindah ke kantor kelas lebih tinggi disebut pengembangan horizontal, tetapi batas grade ikut naik. Bagaimana mencegah pegawai terbaik meninggalkan cabang kelas 3 dan daerah terpencil?</p><p class="w"><b>Dasar:</b> Bagian 4B. Contohnya Customer Service kelas 3 naik menjadi Customer Service kelas 2, dengan batas grade 6 menjadi 7.</p><div class="meta"><span class="tag">Risiko</span></div></li>
+    <li class="q" data-d="j"><span class="id">J7</span><p class="t">Manajer Kasus itu jabatan keahlian atau anak tangga menuju Kepala Bidang? Di mana jalur spesialis yang dijanjikan?</p><p class="w"><b>Dasar:</b> bagan jabatan hanya satu tangga vertikal. Rekomendasi 6 menyebut jalur manajerial dan jalur spesialis, tanpa rancangan.</p><div class="meta"><span class="tag">Desain</span></div></li>
+    <li class="q" data-d="j"><span class="id">J8</span><p class="t">Siapa yang menilai asesmen, seberapa sering, dan bagaimana pegawai mengajukan keberatan? Apa yang terjadi pada grade pegawai jika kelas kantornya turun?</p><p class="w"><b>Dasar:</b> kenaikan jenjang digantungkan pada asesmen, kompetensi, kinerja, dan kebutuhan organisasi, tanpa aturan main.</p><div class="meta"><span class="tag">Tata kelola</span></div></li>
+    <li class="q" data-d="j"><span class="id">J9</span><p class="t">Mengapa hanya bidang pelayanan? Bagaimana kesetaraan dengan bidang lain di kantor cabang, dan ukuran apa yang akan membuktikan penataan ini menaikkan mutu layanan?</p><p class="w"><b>Dasar:</b> tujuan menyebut motivasi, retensi, dan kualitas pelayanan, tetapi kajian tidak menetapkan indikator maupun kajian dampak ke fungsi lain.</p><div class="meta"><span class="tag">Ruang lingkup</span></div></li>
+  </ol>
+</section>
+
+<section class="sec" data-s="f">
+  <div class="sec-h"><span class="code">F</span><h2>Formulir kredensial PLKK rumah sakit<small>Tiga aspek berbobot 4, 3, dan 2, dengan kriteria A, B, dan C</small></h2></div>
+  <ol class="qs">
+    <li class="q p" data-d="f"><span class="id">F1</span><p class="t">Dari mana angka pembagi 315? Jumlah nilai maksimum butir yang tercantum menghasilkan 319.</p><p class="w"><b>Dasar:</b> nilai maksimum per aspek adalah SDM 33, sarana 57, dan lainnya 8, sehingga <span class="tex" data-tex="33\times4+57\times3+8\times2=319">33×4 + 57×3 + 8×2 = 319</span>. Rumus di formulir membagi dengan 315.</p><div class="meta"><span class="tag pr">Prioritas</span><span class="tag">Hitungan</span></div></li>
+    <li class="q p" data-d="f"><span class="id">F2</span><p class="t">Rumah sakit dengan sarana lengkap sudah masuk kriteria B tanpa satu poin pun dari aspek SDM. Mengapa tidak ada nilai minimum per aspek?</p><p class="w"><b>Dasar:</b> sarana penuh bernilai <span class="tex" data-tex="57\times3=171">57×3 = 171</span>, dan <span class="tex" data-tex="\tfrac{171}{315}=54{,}3\%">171/315 = 54,3%</span>. Kriteria B berlaku untuk 50% sampai 75%.</p><div class="meta"><span class="tag pr">Prioritas</span><span class="tag">Desain</span></div></li>
+    <li class="q" data-d="f"><span class="id">F3</span><p class="t">Untuk layanan kecelakaan kerja, mengapa sistem antrean bernilai lebih tinggi daripada dokter ortopedi?</p><p class="w"><b>Dasar:</b> sistem antrean <span class="tex" data-tex="2\times3=6">2×3 = 6</span> poin akhir, dokter ortopedi atau bedah saraf <span class="tex" data-tex="1\times4=4">1×4 = 4</span>, televisi dan koran masing-masing <span class="tex" data-tex="1\times3=3">1×3 = 3</span>.</p><div class="meta"><span class="tag">Desain</span></div></li>
+    <li class="q" data-d="f"><span class="id">F4</span><p class="t">Mengapa tidak ada satu butir pun tentang hasil layanan, seperti IGD 24 jam, waktu tanggap, ketersediaan implan, peserta kembali bekerja, atau riwayat temuan klaim?</p><p class="w"><b>Dasar:</b> semua butir menanyakan ada atau tidak ada. Formulir menghitung keberadaan sarana dan tenaga, bukan kinerja.</p><div class="meta"><span class="tag">Mutu</span></div></li>
+    <li class="q" data-d="f"><span class="id">F5</span><p class="t">Apa arti tanda ** dan *** pada dokter umum, dokter spesialis, dan ortopedi? Berapa nilai untuk rumah sakit dengan tepat enam dokter umum?</p><p class="w"><b>Dasar:</b> tidak ada keterangan tanda bintang. Dokter umum dinilai 1 untuk "1-5" dan 2 untuk "&gt;6". Butir "Ada" juga tidak membedakan dokter tetap dan dokter tamu.</p><div class="meta"><span class="tag">Kejelasan</span></div></li>
+    <li class="q" data-d="f"><span class="id">F6</span><p class="t">Apa akibat kriteria A, B, dan C? Apakah C ditolak, berapa lama hasilnya berlaku, dan bagaimana isian diverifikasi?</p><p class="w"><b>Dasar:</b> formulir berhenti di huruf kriteria dan kolom tanda tangan Tim Penilai serta "Menyetujui". Konsekuensi dan masa berlaku tidak tertulis.</p><div class="meta"><span class="tag">Tata kelola</span></div></li>
+    <li class="q" data-d="f"><span class="id">F7</span><p class="t">Mengapa kesiapan koding tidak dinilai, misalnya petugas koding, tim casemix, dan rekam medis elektronik?</p><p class="w"><b>Dasar:</b> kajian koding dan kajian AI bergantung pada kemampuan itu. Formulir hanya menanyakan "kesediaan menggunakan aplikasi PLKK".</p><div class="meta"><span class="tag">Keterkaitan</span></div></li>
+    <li class="q" data-d="f"><span class="id">F8</span><p class="t">Rumah sakit khusus ortopedi kehilangan poin karena tidak punya dokter jiwa, paru, atau mata. Apakah ada formulir tersendiri, dan bagaimana perlakuan untuk satu-satunya rumah sakit di wilayah terpencil?</p><p class="w"><b>Dasar:</b> satu formulir dipakai untuk rumah sakit umum dan khusus. Kepemilikan gedung, lokasi di jalan utama, dan parkir roda empat ikut menambah nilai.</p><div class="meta"><span class="tag">Keadilan</span></div></li>
+  </ol>
+</section>
+
+<section class="sec" data-s="x">
+  <div class="sec-h"><span class="code">X</span><h2>Lintas dokumen<small>Urutan, konsistensi, dan pemilik keputusan</small></h2></div>
+  <ol class="qs">
+    <li class="q p" data-d="x"><span class="id">X1</span><p class="t">Standardisasi koding diagnosis dan tindakan tidak tercantum di roadmap AI 2027. Mana yang dikerjakan lebih dulu, dan apakah ada satu rencana induk untuk keduanya?</p><p class="w"><b>Dasar:</b> kajian koding menyebut koding sebagai penyedia data terstruktur bagi AI. Roadmap 2027 hanya memuat PKS, obat, alkes, tarif operasi, implan, dan prompt.</p><div class="meta"><span class="tag pr">Prioritas</span><span class="tag">Urutan</span></div></li>
+    <li class="q" data-d="x"><span class="id">X2</span><p class="t">Siapa pemilik tunggal kebijakan tarif? Kajian koding bicara referensi per wilayah, kajian AI bicara standar oleh Kantor Pusat dan paket per wilayah kerja.</p><p class="w"><b>Dasar:</b> Rekomendasi 2 kajian koding dan usulan keputusan nomor 2 kajian AI mengatur objek yang sama dengan rumusan berbeda.</p><div class="meta"><span class="tag">Konsistensi</span></div></li>
+    <li class="q" data-d="x"><span class="id">X3</span><p class="t">AI ditargetkan mengurangi pekerjaan administratif, sementara usulan grade berangkat dari beban kerja yang naik. Berapa kebutuhan pegawai pelayanan 2027–2031 setelah AI berjalan?</p><p class="w"><b>Dasar:</b> indikator Produktivitas Petugas di kajian AI dan latar belakang kajian karier menunjuk ke arah berlawanan.</p><div class="meta"><span class="tag">SDM</span></div></li>
+    <li class="q" data-d="x"><span class="id">X4</span><p class="t">Dua kajian mengakui kompetensi medis petugas terbatas. Mengapa jenjang karier tidak memuat jalur verifikator medis atau petugas koding beserta sertifikasinya?</p><p class="w"><b>Dasar:</b> kajian karier menyebut kompetensi teknis dan digital secara umum, tanpa mengaitkannya dengan kebutuhan koding dan verifikasi berbantuan AI.</p><div class="meta"><span class="tag">Kompetensi</span></div></li>
+    <li class="q p" data-d="x"><span class="id">X5</span><p class="t">Berapa total biaya keempat inisiatif, dan berapa penghematan klaim JKK yang dijanjikan sebagai imbal baliknya?</p><p class="w"><b>Dasar:</b> tidak ada dokumen yang memuat anggaran. Ketiganya memakai alasan menjaga keberlangsungan dana kelolaan.</p><div class="meta"><span class="tag pr">Prioritas</span><span class="tag">Anggaran</span></div></li>
+    <li class="q" data-d="x"><span class="id">X6</span><p class="t">Apa indikator dari sisi peserta, seperti waktu tunggu tindakan, penolakan rumah sakit, pengaduan, dan lama kembali bekerja?</p><p class="w"><b>Dasar:</b> hampir semua ukuran melihat dari sisi BPJS Ketenagakerjaan. Satu-satunya yang menyentuh peserta berbunyi "terjaganya kualitas pengobatan", tanpa alat ukur.</p><div class="meta"><span class="tag">Peserta</span></div></li>
+    <li class="q" data-d="x"><span class="id">X7</span><p class="t">Jika tarif baku, koding, AI, dan kredensial baru masuk PKS 2027 sekaligus, berapa PLKK yang diperkirakan mundur dan apa rencananya di wilayah dengan satu PLKK?</p><p class="w"><b>Dasar:</b> risiko "ketidaksiapan PLKK" hanya dijawab dengan sosialisasi dan pendampingan. Tidak ada pemetaan kesiapan.</p><div class="meta"><span class="tag">Risiko</span></div></li>
+    <li class="q" data-d="x"><span class="id">X8</span><p class="t">Keputusan apa yang diminta sekarang, dari siapa, dan siapa penanggung jawab tunggal sampai 2031?</p><p class="w"><b>Dasar:</b> hanya kajian AI yang memuat usulan keputusan rapat. Dua kajian lain berhenti pada "perlu mempertimbangkan".</p><div class="meta"><span class="tag">Pemilik</span></div></li>
+  </ol>
+</section>
+
+</main>
+
+<footer><div class="wrap">Angka pada bagian F dihitung ulang dari butir dan bobot di formulir. Pertanyaan lain merujuk pada bagian kajian yang disebut di barisnya.</div></footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script>
+(function(){
+  var chips=[].slice.call(document.querySelectorAll('.chip'));
+  var qs=[].slice.call(document.querySelectorAll('.q'));
+  var secs=[].slice.call(document.querySelectorAll('.sec'));
+  var status=document.getElementById('status');
+  var names={all:'semua dokumen',p:'prioritas',k:'koding',a:'AI',j:'jenjang karier',f:'kredensial',x:'lintas dokumen'};
+  function apply(f){
+    var n=0;
+    qs.forEach(function(q){
+      var show=f==='all'||(f==='p'?q.classList.contains('p'):q.dataset.d===f);
+      q.hidden=!show; if(show)n++;
+    });
+    secs.forEach(function(s){s.hidden=!s.querySelector('.q:not([hidden])');});
+    chips.forEach(function(c){c.setAttribute('aria-pressed',c.dataset.f===f?'true':'false');});
+    status.textContent='Menampilkan '+n+' pertanyaan, '+names[f]+'.';
+    try{sessionStorage.setItem('pk-filter',f);}catch(e){}
+  }
+  chips.forEach(function(c){c.addEventListener('click',function(){apply(c.dataset.f);});});
+  var saved=null; try{saved=sessionStorage.getItem('pk-filter');}catch(e){}
+  if(saved&&names[saved]&&saved!=='all')apply(saved);
+
+  document.getElementById('copy').addEventListener('click',function(){
+    var btn=this,out=[];
+    secs.forEach(function(s){
+      if(s.hidden)return;
+      out.push(s.querySelector('h2').firstChild.textContent.trim().toUpperCase());
+      [].forEach.call(s.querySelectorAll('.q:not([hidden])'),function(q){
+        out.push(q.querySelector('.id').textContent+'. '+q.querySelector('.t').textContent);
+      });
+      out.push('');
+    });
+    function done(ok){btn.textContent=ok?'Tersalin':'Gagal salin';setTimeout(function(){btn.textContent='Salin';},1800);}
+    try{navigator.clipboard.writeText(out.join('\n').trim()).then(function(){done(true);},function(){done(false);});}
+    catch(e){done(false);}
+  });
+
+  if(window.katex){
+    [].forEach.call(document.querySelectorAll('.tex'),function(el){
+      try{katex.render(el.dataset.tex,el,{throwOnError:true});}catch(e){}
+    });
+  }
+})();
+</script>
+</body>
+</html>
