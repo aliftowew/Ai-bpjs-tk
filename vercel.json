@@ -1,0 +1,5 @@
+{
+  "rewrites": [
+    { "source": "/", "destination": "/Pertanyaan_Kritis_Program_JKK.html" }
+  ]
+}
